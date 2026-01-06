@@ -1,4 +1,3 @@
-
 VerseX is a blockchain-based platform for poets and writers to mint, publish, and manage their written works as verified NFTs on the Stacks blockchain. Each poem or written piece becomes a unique, ownable digital asset with immutable proof of authorship and publication timestamp.
 
 ## Overview
